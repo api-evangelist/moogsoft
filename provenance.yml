@@ -68,6 +68,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -77,7 +80,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -128,21 +131,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -153,6 +141,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/moogsoft-lifecycle.yml:
@@ -475,57 +466,297 @@ artifacts:
   openapi/moogsoft-workflows-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/moogsoft-acknowledge-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-alert-columns-resource-v-2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-alert-filters-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-alert-workflows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-alerts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-alerts-incidents-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-alerts-search-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-api-keys-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-apikeys-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-appinsights-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-audits-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-autoclose-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-autoclose-policy-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-automation-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-azure-app-insights-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-byoapi-integration-endpoints-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-catalogs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-cloudwatch-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-cloudwatch-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-collector-installer-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-collector-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-collector-upgrade-schedules-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-collectors-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-config-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-correlation-definitions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-correlation-groups-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-create-your-own-integration-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-custom-integration-configs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-custom-integration-endpoints-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-custom-integration-error-logs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-custom-integration-traffic-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-dashboardsummarypost-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-datum-index-suggestions-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-datum-indexes-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-datums-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-event-columns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-event-deltas-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-event-workflows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-events-filters-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-events-integration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-events-integration-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-features-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-groups-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-incident-columns-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-incident-comments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-incident-filters-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-incident-similarity-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-incident-tags-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-incident-workflows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-incidents-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-instance-type-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-license-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-maintenance-windows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-manual-collector-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-menu-action-categories-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-menu-actions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-metrics-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-notification-policies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-on-call-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-on-call-schedule-occurrences-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-on-call-schedules-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-operationalstats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-overviewstats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-pagerduty-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-pagerduty-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-pagerduty-test-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-permissions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-plugin-config-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-plugins-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-policies-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-probable-root-cause-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-product-feedback-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-roles-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-rollup-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-rollup-service-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-root-cause-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-similar-incidents-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-similar-incidents-settings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-situation-room-resource-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-sso-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-standalone-workflows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-support-files-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-test-workflows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-ui-services-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-user-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-user-management-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-views-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-watchers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-webhook-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-webhooks-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-webhooksv2-logs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-webhooksv2-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-workflow-actions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/moogsoft-workflow-dependent-on-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/moogsoft-workflow-engine-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/moogsoft-workflows-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/moogsoft-packages.yml:
     method: searched
     evidence: declared in the artifact
